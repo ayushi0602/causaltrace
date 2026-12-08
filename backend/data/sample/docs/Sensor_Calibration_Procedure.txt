@@ -1,0 +1,8 @@
+Instrumentation: Sensor Calibration and Signal Fault Procedure
+SYNTHETIC DOCUMENT - written for the CausalTrace demo. Not a real manufacturer's manual; values and procedures are illustrative.
+
+When to suspect a sensor fault
+Readings that jump to physically implausible values, drop out, or stay stuck while other sensors on the same machine are normal usually indicate a sensor fault rather than a process fault. The controller reports E615 (sensor signal fault).
+
+Procedure
+Check sensor wiring and connector, compare with a portable reference instrument, recalibrate or replace the sensor or transmitter. Do not shut down the process based only on a single faulty signal.

@@ -1,0 +1,31 @@
+# CausalTrace backend dependencies: CPU only, Apple Silicon compatible, no paid APIs.
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.19
+pydantic==2.10.4
+pydantic-settings==2.7.0
+
+# Orchestration + RAG
+langgraph==0.2.76
+langchain-core==0.3.28
+langchain-text-splitters==0.3.4
+sentence-transformers==3.3.1
+torch==2.15.0
+transformers==4.57.6
+faiss-cpu==1.9.0.post1
+pypdf==5.1.0
+
+# ML / data / graph
+scikit-learn==1.6.0
+pandas==2.2.3
+numpy==1.26.4
+joblib==1.4.2
+networkx==3.4.2
+neo4j==6.4.1          # optional: only used when CT_GRAPH_BACKEND=neo4j
+
+# Sample-data generation (writes the synthetic PDF manuals)
+fpdf2==2.9.0
+
+# Testing
+pytest==8.3.4
+httpx==0.28.1

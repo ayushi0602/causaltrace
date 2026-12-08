@@ -1,0 +1,280 @@
+date,machine_id,component,action,technician
+2025-06-02,M-301,Lubrication system,Lubrication: greased bearings per schedule,T01
+2025-06-03,C-201,Cooling system,Cooling service: cleaned coolant filter and checked fan,T02
+2025-06-03,H-401,General,"Routine inspection: visual check, no defects",T03
+2025-06-07,C-201,Instrumentation,Sensor calibration check,T04
+2025-06-08,P-102,Lubrication system,Lubrication: greased bearings per schedule,T05
+2025-06-15,H-401,Lubrication system,Lubrication: greased bearings per schedule,T06
+2025-06-17,C-201,General,"Routine inspection: visual check, no defects",T01
+2025-06-18,P-101,Lubrication system,Lubrication: greased bearings per schedule,T02
+2025-06-20,P-102,General,"Routine inspection: visual check, no defects",T03
+2025-06-23,M-301,Lubrication system,Lubrication: greased bearings per schedule,T04
+2025-06-23,P-101,Instrumentation,Sensor calibration check,T05
+2025-06-25,M-301,General,"Routine inspection: visual check, no defects",T06
+2025-06-26,P-101,General,"Routine inspection: visual check, no defects",T01
+2025-06-27,P-102,Instrumentation,Sensor calibration check,T02
+2025-06-28,M-301,Cooling system,Cooling service: cleaned coolant filter and checked fan,T03
+2025-07-01,P-102,Lubrication system,Lubrication: greased bearings per schedule,T04
+2025-07-02,H-401,Cooling system,Cooling service: cleaned coolant filter and checked fan,T05
+2025-07-03,H-401,Lubrication system,Lubrication: greased bearings per schedule,T06
+2025-07-05,H-401,General,"Routine inspection: visual check, no defects",T01
+2025-07-09,P-101,Lubrication system,Lubrication: greased bearings per schedule,T02
+2025-07-14,P-102,Cooling system,Cooling service: cleaned coolant filter and checked fan,T03
+2025-07-15,C-201,General,"Routine inspection: visual check, no defects",T04
+2025-07-16,M-301,Lubrication system,Lubrication: greased bearings per schedule,T05
+2025-07-18,M-301,Instrumentation,Sensor calibration check,T06
+2025-07-21,P-102,Lubrication system,Lubrication: greased bearings per schedule,T01
+2025-07-22,P-102,General,"Routine inspection: visual check, no defects",T02
+2025-07-24,H-401,Lubrication system,Lubrication: greased bearings per schedule,T03
+2025-07-25,M-301,General,"Routine inspection: visual check, no defects",T04
+2025-07-26,P-101,General,"Routine inspection: visual check, no defects",T05
+2025-07-27,P-101,Lubrication system,Lubrication: greased bearings per schedule,T06
+2025-07-29,P-101,Cooling system,Cooling service: cleaned coolant filter and checked fan,T01
+2025-08-02,H-401,General,"Routine inspection: visual check, no defects",T02
+2025-08-07,C-201,Cooling system,Cooling service: cleaned coolant filter and checked fan,T03
+2025-08-07,M-301,Lubrication system,Lubrication: greased bearings per schedule,T04
+2025-08-10,H-401,Instrumentation,Sensor calibration check,T05
+2025-08-10,P-102,Lubrication system,Lubrication: greased bearings per schedule,T06
+2025-08-12,C-201,General,"Routine inspection: visual check, no defects",T01
+2025-08-15,P-101,Lubrication system,Lubrication: greased bearings per schedule,T02
+2025-08-17,H-401,Lubrication system,Lubrication: greased bearings per schedule,T03
+2025-08-21,P-102,General,"Routine inspection: visual check, no defects",T04
+2025-08-22,M-301,Cooling system,Cooling service: cleaned coolant filter and checked fan,T05
+2025-08-24,M-301,General,"Routine inspection: visual check, no defects",T06
+2025-08-27,P-101,General,"Routine inspection: visual check, no defects",T01
+2025-08-29,H-401,Cooling system,Cooling service: cleaned coolant filter and checked fan,T02
+2025-08-29,P-102,Lubrication system,Lubrication: greased bearings per schedule,T03
+2025-08-30,H-401,General,"Routine inspection: visual check, no defects",T04
+2025-08-31,M-301,Lubrication system,Lubrication: greased bearings per schedule,T05
+2025-09-03,P-101,Lubrication system,Lubrication: greased bearings per schedule,T06
+2025-09-06,H-401,Lubrication system,Lubrication: greased bearings per schedule,T01
+2025-09-09,C-201,General,"Routine inspection: visual check, no defects",T02
+2025-09-14,P-102,Cooling system,Cooling service: cleaned coolant filter and checked fan,T03
+2025-09-19,C-201,Bearing assembly,Bearing replacement: replaced bearing (preventive),T04
+2025-09-19,P-102,General,"Routine inspection: visual check, no defects",T05
+2025-09-20,P-102,Lubrication system,Lubrication: greased bearings per schedule,T06
+2025-09-23,M-301,Lubrication system,Lubrication: greased bearings per schedule,T01
+2025-09-23,M-301,General,"Routine inspection: visual check, no defects",T02
+2025-09-25,P-101,Lubrication system,Lubrication: greased bearings per schedule,T03
+2025-09-26,P-101,Cooling system,Cooling service: cleaned coolant filter and checked fan,T04
+2025-09-27,P-101,General,"Routine inspection: visual check, no defects",T05
+2025-09-29,H-401,Lubrication system,Lubrication: greased bearings per schedule,T06
+2025-10-01,C-201,Cooling system,Cooling service: cleaned coolant filter and checked fan,T01
+2025-10-01,H-401,General,"Routine inspection: visual check, no defects",T02
+2025-10-02,C-201,Instrumentation,Sensor calibration check,T03
+2025-10-08,C-201,General,"Routine inspection: visual check, no defects",T04
+2025-10-09,P-102,Lubrication system,Lubrication: greased bearings per schedule,T05
+2025-10-11,M-301,Lubrication system,Lubrication: greased bearings per schedule,T06
+2025-10-16,P-101,Lubrication system,Lubrication: greased bearings per schedule,T01
+2025-10-18,P-102,General,"Routine inspection: visual check, no defects",T02
+2025-10-21,M-301,General,"Routine inspection: visual check, no defects",T03
+2025-10-22,M-301,Cooling system,Cooling service: cleaned coolant filter and checked fan,T04
+2025-10-23,H-401,Lubrication system,Lubrication: greased bearings per schedule,T05
+2025-10-28,P-101,General,"Routine inspection: visual check, no defects",T06
+2025-10-29,P-101,Instrumentation,Sensor calibration check,T01
+2025-10-29,P-102,Lubrication system,Lubrication: greased bearings per schedule,T02
+2025-10-30,H-401,Cooling system,Cooling service: cleaned coolant filter and checked fan,T03
+2025-10-31,H-401,General,"Routine inspection: visual check, no defects",T04
+2025-11-02,P-102,Instrumentation,Sensor calibration check,T05
+2025-11-03,M-301,Lubrication system,Lubrication: greased bearings per schedule,T06
+2025-11-04,P-101,Lubrication system,Lubrication: greased bearings per schedule,T01
+2025-11-06,M-301,Instrumentation,Sensor calibration check,T02
+2025-11-07,C-201,General,"Routine inspection: visual check, no defects",T03
+2025-11-11,P-102,Cooling system,Cooling service: cleaned coolant filter and checked fan,T04
+2025-11-12,H-401,Lubrication system,Lubrication: greased bearings per schedule,T05
+2025-11-17,P-102,General,"Routine inspection: visual check, no defects",T06
+2025-11-18,M-301,General,"Routine inspection: visual check, no defects",T01
+2025-11-18,P-102,Lubrication system,Lubrication: greased bearings per schedule,T02
+2025-11-22,M-301,Lubrication system,Lubrication: greased bearings per schedule,T03
+2025-11-24,P-101,Lubrication system,Lubrication: greased bearings per schedule,T04
+2025-11-24,P-101,Cooling system,Cooling service: cleaned coolant filter and checked fan,T05
+2025-11-25,C-201,Cooling system,Cooling service: cleaned coolant filter and checked fan,T06
+2025-11-27,P-101,General,"Routine inspection: visual check, no defects",T01
+2025-11-28,H-401,Instrumentation,Sensor calibration check,T02
+2025-11-29,H-401,General,"Routine inspection: visual check, no defects",T03
+2025-12-01,H-401,Lubrication system,Lubrication: greased bearings per schedule,T04
+2025-12-05,C-201,General,"Routine inspection: visual check, no defects",T05
+2025-12-12,P-102,Lubrication system,Lubrication: greased bearings per schedule,T06
+2025-12-15,P-101,Lubrication system,Lubrication: greased bearings per schedule,T01
+2025-12-16,M-301,Lubrication system,Lubrication: greased bearings per schedule,T02
+2025-12-18,P-102,General,"Routine inspection: visual check, no defects",T03
+2025-12-20,M-301,General,"Routine inspection: visual check, no defects",T04
+2025-12-23,H-401,Lubrication system,Lubrication: greased bearings per schedule,T05
+2025-12-24,M-301,Cooling system,Cooling service: cleaned coolant filter and checked fan,T06
+2025-12-25,P-101,General,"Routine inspection: visual check, no defects",T01
+2025-12-27,H-401,General,"Routine inspection: visual check, no defects",T02
+2025-12-30,H-401,Cooling system,Cooling service: cleaned coolant filter and checked fan,T03
+2025-12-30,P-102,Lubrication system,Lubrication: greased bearings per schedule,T04
+2026-01-03,M-301,Lubrication system,Lubrication: greased bearings per schedule,T05
+2026-01-04,C-201,General,"Routine inspection: visual check, no defects",T06
+2026-01-05,P-101,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-01-10,H-401,Lubrication system,Lubrication: greased bearings per schedule,T02
+2026-01-15,P-102,Cooling system,Cooling service: cleaned coolant filter and checked fan,T03
+2026-01-18,P-102,General,"Routine inspection: visual check, no defects",T04
+2026-01-21,M-301,General,"Routine inspection: visual check, no defects",T05
+2026-01-22,C-201,Cooling system,Cooling service: cleaned coolant filter and checked fan,T06
+2026-01-22,M-301,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-01-22,P-101,General,"Routine inspection: visual check, no defects",T02
+2026-01-22,P-102,Lubrication system,Lubrication: greased bearings per schedule,T03
+2026-01-25,P-101,Lubrication system,Lubrication: greased bearings per schedule,T04
+2026-01-27,H-401,General,"Routine inspection: visual check, no defects",T05
+2026-01-27,P-101,Cooling system,Cooling service: cleaned coolant filter and checked fan,T06
+2026-01-30,H-401,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-02-02,C-201,General,"Routine inspection: visual check, no defects",T02
+2026-02-05,C-201,Instrumentation,Sensor calibration check,T03
+2026-02-10,M-301,Lubrication system,Lubrication: greased bearings per schedule,T04
+2026-02-10,P-102,Lubrication system,Lubrication: greased bearings per schedule,T05
+2026-02-16,P-102,General,"Routine inspection: visual check, no defects",T06
+2026-02-18,P-101,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-02-19,M-301,General,"Routine inspection: visual check, no defects",T02
+2026-02-20,H-401,Lubrication system,Lubrication: greased bearings per schedule,T03
+2026-02-23,M-301,Cooling system,Cooling service: cleaned coolant filter and checked fan,T04
+2026-02-23,P-101,General,"Routine inspection: visual check, no defects",T05
+2026-02-24,M-301,Instrumentation,Sensor calibration check,T06
+2026-02-26,P-101,Instrumentation,Sensor calibration check,T01
+2026-02-27,H-401,General,"Routine inspection: visual check, no defects",T02
+2026-03-02,P-102,Lubrication system,Lubrication: greased bearings per schedule,T03
+2026-03-04,C-201,General,"Routine inspection: visual check, no defects",T04
+2026-03-04,H-401,Cooling system,Cooling service: cleaned coolant filter and checked fan,T05
+2026-03-04,M-301,Lubrication system,Lubrication: greased bearings per schedule,T06
+2026-03-04,P-102,Instrumentation,Sensor calibration check,T01
+2026-03-09,P-101,Lubrication system,Lubrication: greased bearings per schedule,T02
+2026-03-15,H-401,Lubrication system,Lubrication: greased bearings per schedule,T03
+2026-03-17,P-102,Cooling system,Cooling service: cleaned coolant filter and checked fan,T04
+2026-03-18,P-102,General,"Routine inspection: visual check, no defects",T05
+2026-03-20,M-301,General,"Routine inspection: visual check, no defects",T06
+2026-03-20,P-102,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-03-24,P-101,General,"Routine inspection: visual check, no defects",T02
+2026-03-25,C-201,Cooling system,Cooling service: cleaned coolant filter and checked fan,T03
+2026-03-28,M-301,Lubrication system,Lubrication: greased bearings per schedule,T04
+2026-03-28,P-101,Lubrication system,Lubrication: greased bearings per schedule,T05
+2026-03-30,H-401,General,"Routine inspection: visual check, no defects",T06
+2026-04-01,P-101,Cooling system,Cooling service: cleaned coolant filter and checked fan,T01
+2026-04-02,H-401,Instrumentation,Sensor calibration check,T02
+2026-04-04,C-201,General,"Routine inspection: visual check, no defects",T03
+2026-04-06,H-401,Lubrication system,Lubrication: greased bearings per schedule,T04
+2026-04-07,P-102,Bearing assembly,Bearing replacement: replaced bearing (preventive),T05
+2026-04-08,P-102,Lubrication system,Lubrication: greased bearings per schedule,T06
+2026-04-10,M-301,Bearing assembly,Bearing replacement: replaced bearing (preventive),T01
+2026-04-17,P-102,General,"Routine inspection: visual check, no defects",T02
+2026-04-18,H-401,Bearing assembly,Bearing replacement: replaced bearing (preventive),T03
+2026-04-19,M-301,General,"Routine inspection: visual check, no defects",T04
+2026-04-19,P-101,Lubrication system,Lubrication: greased bearings per schedule,T05
+2026-04-21,M-301,Lubrication system,Lubrication: greased bearings per schedule,T06
+2026-04-21,P-101,General,"Routine inspection: visual check, no defects",T01
+2026-04-24,M-301,Cooling system,Cooling service: cleaned coolant filter and checked fan,T02
+2026-04-28,H-401,Cooling system,Cooling service: cleaned coolant filter and checked fan,T03
+2026-04-29,H-401,Lubrication system,Lubrication: greased bearings per schedule,T04
+2026-04-29,P-102,Lubrication system,Lubrication: greased bearings per schedule,T05
+2026-05-01,H-401,General,"Routine inspection: visual check, no defects",T06
+2026-05-04,C-201,General,"Routine inspection: visual check, no defects",T01
+2026-05-05,P-101,Bearing assembly,Bearing replacement: replaced bearing (preventive),T02
+2026-05-11,P-102,Cooling system,Cooling service: cleaned coolant filter and checked fan,T03
+2026-05-12,P-101,Lubrication system,Lubrication: greased bearings per schedule,T04
+2026-05-13,M-301,Lubrication system,Lubrication: greased bearings per schedule,T05
+2026-05-19,C-201,Cooling system,Cooling service: cleaned coolant filter and checked fan,T06
+2026-05-19,H-401,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-05-19,P-102,General,"Routine inspection: visual check, no defects",T02
+2026-05-20,P-101,General,"Routine inspection: visual check, no defects",T03
+2026-05-21,M-301,General,"Routine inspection: visual check, no defects",T04
+2026-05-22,P-102,Lubrication system,Lubrication: greased bearings per schedule,T05
+2026-05-31,H-401,General,"Routine inspection: visual check, no defects",T06
+2026-06-02,C-201,General,"Routine inspection: visual check, no defects",T01
+2026-06-03,P-101,Lubrication system,Lubrication: greased bearings per schedule,T02
+2026-06-04,P-101,Cooling system,Cooling service: cleaned coolant filter and checked fan,T03
+2026-06-06,C-201,Instrumentation,Sensor calibration check,T04
+2026-06-06,M-301,Lubrication system,Lubrication: greased bearings per schedule,T05
+2026-06-08,H-401,Lubrication system,Lubrication: greased bearings per schedule,T06
+2026-06-13,P-102,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-06-18,M-301,Cooling system,Cooling service: cleaned coolant filter and checked fan,T02
+2026-06-18,P-102,General,"Routine inspection: visual check, no defects",T03
+2026-06-20,M-301,General,"Routine inspection: visual check, no defects",T04
+2026-06-20,P-101,General,"Routine inspection: visual check, no defects",T05
+2026-06-25,M-301,Lubrication system,Lubrication: greased bearings per schedule,T06
+2026-06-27,P-101,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-06-27,P-102,Instrumentation,Sensor calibration check,T02
+2026-06-29,H-401,Lubrication system,Lubrication: greased bearings per schedule,T03
+2026-06-30,C-201,General,"Routine inspection: visual check, no defects",T04
+2026-06-30,H-401,Cooling system,Cooling service: cleaned coolant filter and checked fan,T05
+2026-06-30,H-401,General,"Routine inspection: visual check, no defects",T06
+2026-06-30,P-101,Instrumentation,Sensor calibration check,T01
+2026-07-02,M-301,Instrumentation,Sensor calibration check,T02
+2026-07-04,P-102,Lubrication system,Lubrication: greased bearings per schedule,T03
+2026-07-13,M-301,Lubrication system,Lubrication: greased bearings per schedule,T04
+2026-07-15,P-102,Cooling system,Cooling service: cleaned coolant filter and checked fan,T05
+2026-07-17,C-201,Cooling system,Cooling service: cleaned coolant filter and checked fan,T06
+2026-07-17,P-101,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-07-18,H-401,Lubrication system,Lubrication: greased bearings per schedule,T02
+2026-07-18,P-102,General,"Routine inspection: visual check, no defects",T03
+2026-07-22,M-301,General,"Routine inspection: visual check, no defects",T04
+2026-07-22,P-101,General,"Routine inspection: visual check, no defects",T05
+2026-07-23,H-401,Instrumentation,Sensor calibration check,T06
+2026-07-24,P-102,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-07-29,C-201,General,"Routine inspection: visual check, no defects",T02
+2026-07-29,H-401,General,"Routine inspection: visual check, no defects",T03
+2026-07-31,M-301,Lubrication system,Lubrication: greased bearings per schedule,T04
+2026-08-04,P-101,Lubrication system,Lubrication: greased bearings per schedule,T05
+2026-08-04,P-101,Cooling system,Cooling service: cleaned coolant filter and checked fan,T06
+2026-08-11,H-401,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-08-16,P-102,Lubrication system,Lubrication: greased bearings per schedule,T02
+2026-08-17,M-301,Cooling system,Cooling service: cleaned coolant filter and checked fan,T03
+2026-08-19,P-102,General,"Routine inspection: visual check, no defects",T04
+2026-08-20,M-301,General,"Routine inspection: visual check, no defects",T05
+2026-08-20,P-101,General,"Routine inspection: visual check, no defects",T06
+2026-08-21,M-301,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-08-28,C-201,General,"Routine inspection: visual check, no defects",T02
+2026-08-28,P-101,Lubrication system,Lubrication: greased bearings per schedule,T03
+2026-08-30,H-401,General,"Routine inspection: visual check, no defects",T04
+2026-09-02,H-401,Cooling system,Cooling service: cleaned coolant filter and checked fan,T05
+2026-09-03,H-401,Lubrication system,Lubrication: greased bearings per schedule,T06
+2026-09-04,P-102,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-09-08,P-102,Cooling system,Cooling service: cleaned coolant filter and checked fan,T02
+2026-09-12,M-301,Lubrication system,Lubrication: greased bearings per schedule,T03
+2026-09-16,P-101,Lubrication system,Lubrication: greased bearings per schedule,T04
+2026-09-18,C-201,Cooling system,Cooling service: cleaned coolant filter and checked fan,T05
+2026-09-19,P-101,General,"Routine inspection: visual check, no defects",T06
+2026-09-19,P-102,General,"Routine inspection: visual check, no defects",T01
+2026-09-21,M-301,General,"Routine inspection: visual check, no defects",T02
+2026-09-22,P-102,Lubrication system,Lubrication: greased bearings per schedule,T03
+2026-09-27,C-201,General,"Routine inspection: visual check, no defects",T04
+2026-09-27,H-401,Lubrication system,Lubrication: greased bearings per schedule,T05
+2026-10-01,H-401,General,"Routine inspection: visual check, no defects",T06
+2026-10-04,M-301,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-10-05,P-101,Lubrication system,Lubrication: greased bearings per schedule,T02
+2026-10-07,M-301,Lubrication system,Lubrication: greased bearings per schedule,T03
+2026-10-11,M-301,Cooling system,Cooling service: cleaned coolant filter and checked fan,T04
+2026-10-12,P-102,Lubrication system,Lubrication: greased bearings per schedule,T05
+2026-10-14,C-201,Instrumentation,Sensor calibration check,T06
+2026-10-19,P-102,General,"Routine inspection: visual check, no defects",T01
+2026-10-21,H-401,Lubrication system,Lubrication: greased bearings per schedule,T02
+2026-10-21,P-101,General,"Routine inspection: visual check, no defects",T03
+2026-10-22,M-301,General,"Routine inspection: visual check, no defects",T04
+2026-10-24,P-101,Instrumentation,Sensor calibration check,T05
+2026-10-28,P-101,Lubrication system,Lubrication: greased bearings per schedule,T06
+2026-10-28,P-102,Instrumentation,Sensor calibration check,T01
+2026-10-29,C-201,General,"Routine inspection: visual check, no defects",T02
+2026-10-29,M-301,Instrumentation,Sensor calibration check,T03
+2026-10-31,H-401,General,"Routine inspection: visual check, no defects",T04
+2026-11-01,H-401,Cooling system,Cooling service: cleaned coolant filter and checked fan,T05
+2026-11-01,P-102,Lubrication system,Lubrication: greased bearings per schedule,T06
+2026-11-05,M-301,Drive motor,Corrective: Cleared conveyor jam and checked motor current,T01
+2026-11-07,P-102,Cooling system,Cooling service: cleaned coolant filter and checked fan,T02
+2026-11-08,H-401,Lubrication system,Lubrication: greased bearings per schedule,T03
+2026-11-08,P-101,Cooling system,Corrective: Cleaned clogged coolant strainer and flushed heat exchanger,T04
+2026-11-11,P-102,Discharge valve,Valve work: actuator overhaul and refit,T05
+2026-11-14,C-201,Bearing assembly,"Corrective: Replaced bearing (new bearing installed), outer race spalling found",T06
+2026-11-15,P-101,Lubrication system,Lubrication: greased bearings per schedule,T01
+2026-11-18,P-102,General,"Routine inspection: visual check, no defects",T02
+2026-11-18,P-102,Discharge valve,Corrective: Recalibrated valve positioner and stroke-tested actuator,T03
+2026-11-19,C-201,Cooling system,Cooling service: cleaned coolant filter and checked fan,T04
+2026-11-20,H-401,Instrumentation,Sensor calibration check,T05
+2026-11-20,P-101,General,"Routine inspection: visual check, no defects",T06
+2026-11-21,M-301,General,"Routine inspection: visual check, no defects",T01
+2026-11-21,M-301,Lubrication system,Corrective: Re-greased motor bearings and topped up oil,T02
+2026-11-22,P-102,Lubrication system,Lubrication: greased bearings per schedule,T03
+2026-11-24,H-401,Mechanical seal,Corrective: Replaced rod seal and performed leak test,T04
+2026-11-26,H-401,Lubrication system,Lubrication: greased bearings per schedule,T05
+2026-11-27,P-101,Instrumentation,Corrective: Re-terminated temperature sensor wiring and recalibrated transmitter,T06
+2026-11-28,C-201,General,"Routine inspection: visual check, no defects",T01
+2026-11-28,P-101,Cooling system,Cooling service: cleaned coolant filter and checked fan,T02
+2026-11-29,H-401,General,"Routine inspection: visual check, no defects",T03

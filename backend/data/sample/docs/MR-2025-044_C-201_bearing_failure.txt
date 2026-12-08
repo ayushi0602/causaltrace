@@ -1,0 +1,11 @@
+Maintenance Report MR-2025-044 - C-201 rotor bearing failure (Sept 2025)
+SYNTHETIC DOCUMENT - written for the CausalTrace demo. Not a real manufacturer's manual; values and procedures are illustrative.
+
+Symptom
+Vibration rose from 3 mm/s to above 8 mm/s over two days with spikes; E205 alarms; operators heard grinding.
+
+Findings
+Outer race spalling on the drive-end bearing. Bearing wear was the root cause.
+
+Action taken
+Replaced the bearing assembly; vibration returned to baseline.

@@ -1,0 +1,33 @@
+# NOTE: written but not tested locally (Docker is not installed on the dev machine).
+services:
+  backend:
+    build: ./backend
+    env_file:
+      - path: ./backend/.env
+        required: false
+    environment:
+      CT_GRAPH_BACKEND: ${CT_GRAPH_BACKEND:-networkx}
+      CT_NEO4J_URI: ${CT_NEO4J_URI:-bolt://neo4j:7687}
+      CT_NEO4J_USER: ${CT_NEO4J_USER:-neo4j}
+      CT_NEO4J_PASSWORD: ${CT_NEO4J_PASSWORD:-}
+    volumes:
+      - causaltrace-data:/app/data
+    ports:
+      - "8000:8000"
+  frontend:
+    build: ./frontend
+    depends_on: [backend]
+    ports:
+      - "8080:80"
+  # Optional: start with `docker compose --profile neo4j up` and set CT_GRAPH_BACKEND=neo4j
+  # and CT_NEO4J_PASSWORD in your shell or backend/.env (never commit it).
+  neo4j:
+    image: neo4j:5-community
+    profiles: ["neo4j"]
+    environment:
+      NEO4J_AUTH: neo4j/${CT_NEO4J_PASSWORD}  # must be set when using this profile
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+volumes:
+  causaltrace-data:

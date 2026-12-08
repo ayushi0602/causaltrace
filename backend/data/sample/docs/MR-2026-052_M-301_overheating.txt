@@ -1,0 +1,11 @@
+Maintenance Report MR-2026-052 - M-301 overheating (Feb 2026)
+SYNTHETIC DOCUMENT - written for the CausalTrace demo. Not a real manufacturer's manual; values and procedures are illustrative.
+
+Symptom
+Motor temperature rose about 10 C and vibration doubled; E412 lubricant flow low.
+
+Findings
+Lubrication had been skipped for seven weeks; grease was dark and hardened. Insufficient lubrication confirmed.
+
+Action taken
+Re-greased bearings, replaced grease line; added lubrication task to weekly checklist.

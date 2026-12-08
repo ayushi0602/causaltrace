@@ -1,0 +1,12 @@
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.env
+backend/data/causaltrace.db
+backend/data/index/
+backend/data/uploads/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+.DS_Store

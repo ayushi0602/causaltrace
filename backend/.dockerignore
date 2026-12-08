@@ -1,0 +1,7 @@
+.venv
+__pycache__
+.pytest_cache
+data/causaltrace.db
+data/index
+data/uploads
+.env
